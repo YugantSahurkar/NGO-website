@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Donate to Naari Shakti — Support women empowerment, clean water, education and orphan children through your generous contribution.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Donate — Naari Shakti</title>
+  <link rel="stylesheet" href="donation.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="mainNav">
+    <div class="nav-brand">
+      <a href="index.html">
+        <img class="nav-logo" src="ns-r.webp" alt="Naari Shakti Logo" />
+      </a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars" id="menuIcon"></i>
+    </button>
+    <div class="nav-links-wrapper" id="navLinks">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#yyy">Goals</a></li>
+        <li><a href="index.html#ppp">Contact Us</a></li>
+        <li><a href="donation.html" class="nav-btn-donate">Donate Us</a></li>
+        <li><a href="login.html" class="nav-btn-login">Log In</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO BANNER ===== -->
+  <section class="donation-hero">
+    <div class="hero-content">
+      <h1>Make a Difference Today</h1>
+      <p>Your generous support empowers women and transforms communities across India.</p>
+    </div>
+  </section>
+
+  <!-- ===== DONATION METHODS ===== -->
+  <section class="donation-section">
+    <h2 class="section-title">Choose Your Donation Method</h2>
+
+    <div class="donation-cards">
+
+      <!-- Card 1 — Bank Transfer -->
+      <div class="don-card">
+        <div class="don-card-icon">
+          <i class="fa-solid fa-building-columns"></i>
+        </div>
+        <h3 class="don-card-title">Direct Bank Transfer</h3>
+        <p class="don-card-sub">Transfer directly to our bank account</p>
+        <hr class="don-divider">
+        <form class="bank-form" onsubmit="return false;">
+          <div class="field-group">
+            <label for="bankName">Bank Name</label>
+            <input id="bankName" class="don-input" type="text" placeholder="e.g. State Bank of India">
+          </div>
+          <div class="field-group">
+            <label for="accNumber">Account Number</label>
+            <input id="accNumber" class="don-input" type="text" placeholder="Enter Account Number">
+          </div>
+          <div class="field-group">
+            <label for="ifscCode">IFSC Code</label>
+            <input id="ifscCode" class="don-input" type="text" placeholder="e.g. SBIN0001234">
+          </div>
+          <div class="amount-btns">
+            <button type="button" class="amt-btn" onclick="selectAmt(this)">₹500</button>
+            <button type="button" class="amt-btn" onclick="selectAmt(this)">₹1,000</button>
+            <button type="button" class="amt-btn" onclick="selectAmt(this)">₹5,000</button>
+            <button type="button" class="amt-btn custom-amt">Custom</button>
+          </div>
+          <button type="submit" class="btn-donate" onclick="handleDonate()">Donate Now</button>
+        </form>
+        <p class="screenshot-note">
+          <i class="fa-solid fa-circle-info"></i>
+          Please share the payment screenshot on <strong>+91 1234567890</strong>
+        </p>
+      </div>
+
+      <!-- Card 2 — Scan to Pay -->
+      <div class="don-card">
+        <div class="don-card-icon qr-icon">
+          <i class="fa-solid fa-qrcode"></i>
+        </div>
+        <h3 class="don-card-title">Scan to Pay</h3>
+        <p class="don-card-sub">Use any UPI app to scan and donate instantly</p>
+        <hr class="don-divider">
+        <div class="qr-wrapper">
+          <img src="scanner.jpg" alt="QR Code for payment" class="qr-img">
+        </div>
+        <div class="upi-apps">
+          <span class="upi-tag"><i class="fa-solid fa-mobile-screen-button"></i> GPay</span>
+          <span class="upi-tag"><i class="fa-solid fa-mobile-screen-button"></i> PhonePe</span>
+          <span class="upi-tag"><i class="fa-solid fa-mobile-screen-button"></i> Paytm</span>
+          <span class="upi-tag"><i class="fa-solid fa-mobile-screen-button"></i> BHIM</span>
+        </div>
+        <p class="screenshot-note">
+          <i class="fa-solid fa-circle-info"></i>
+          After payment, share screenshot on <strong>+91 1234567890</strong>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== MAP SECTION ===== -->
+  <section class="map-section">
+    <h2 class="section-title">Find Us</h2>
+    <p class="map-sub">440034 — Lokmanya Nagar, New Subhedar Layout, Nagpur</p>
+    <div class="map-wrapper">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d25172.762386047307!2d79.12330953308364!3d21.11382948298019!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjHCsDA2JzE0LjQiTiA3OcKwMDcnMjQuNCJF!5e0!3m2!1sen!2sin!4v1683050514343!5m2!1sen!2sin"
+        title="Naari Shakti Location Map"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer-bottom">
+    <p>
+      <b>Naari_shakti™</b> is a Registered <b>501(c)(3)</b>, Tax ID <b>82-1670588</b>
+    </p>
+    <p>&#169; Copyright 2023 | All Rights Reserved | Powered by Naari_shakti™ India</p>
+    <a href="index.html" class="back-home">← Back to Home</a>
+  </footer>
+
+  <script>
+    // Hamburger menu
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks   = document.getElementById('navLinks');
+    const menuIcon   = document.getElementById('menuIcon');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+      menuIcon.className = isOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuIcon.className = 'fa-solid fa-bars';
+      });
+    });
+
+    // Quick amount selector
+    function selectAmt(btn) {
+      document.querySelectorAll('.amt-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function handleDonate() {
+      alert('Thank you for your generous donation! Please share the payment screenshot on +91 1234567890.');
+    }
+  </script>
+
+</body>
+</html>
